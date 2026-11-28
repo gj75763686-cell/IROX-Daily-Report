@@ -1,0 +1,36 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Core IROX Botanical Forest & Lime Palette (matching HTML CSS variables)
+val IroxInk = Color(0xFF14251A)
+val IroxInk2 = Color(0xFF203B29)
+val IroxIvory = Color(0xFFF4F8F4)
+val IroxCard = Color(0xFFFFFFFF)
+val IroxLine = Color(0xFFDCE8DD)
+val IroxLine2 = Color(0xFFC8D8CA)
+val IroxMuted = Color(0xFF718074)
+val IroxLabel = Color(0xFF536257)
+val IroxPlaceholder = Color(0xFFA0ADA2)
+val IroxText = Color(0xFF17231A)
+val IroxLime = Color(0xFF9BDC28)
+val IroxLimeSoft = Color(0xFFEFF9DC)
+val IroxLimeBorder = Color(0xFFD5E9B5)
+val IroxLimeHover = Color(0xFFE1F2C7)
+val IroxLimeText = Color(0xFF36551D)
+val IroxLimeIcon = Color(0xFF5C8424)
+val IroxDanger = Color(0xFFD62828)
+val IroxOk = Color(0xFF168447)
+val IroxHeaderText = Color(0xFFF7FFF7)
+val IroxHeaderSubtitle = Color(0xFFC6D2C8)
+
+// Dark mode botanical variants
+val IroxDarkBg = Color(0xFF0E1A12)
+val IroxDarkCard = Color(0xFF17281D)
+val IroxDarkLine = Color(0xFF273F2F)
+val IroxDarkLine2 = Color(0xFF355440)
+val IroxDarkText = Color(0xFFEAF3EC)
+val IroxDarkMuted = Color(0xFF98AB9C)
+val IroxDarkLimeSoft = Color(0xFF233A1A)
+val IroxDarkLimeBorder = Color(0xFF3D632B)
+val IroxDarkLimeText = Color(0xFFC9F27B)

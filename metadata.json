@@ -1,0 +1,6 @@
+{
+  "name": "IROX گزارش روزانه",
+  "description": "ثبت گزارش عملکرد روزانه استادکاران و شاگردان پروژه های IROX",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
